@@ -1,0 +1,10 @@
+password,length,uppercase,lowercase,digits,special,strength
+hello,5,0,5,0,0,Weak
+hello123,8,0,5,3,0,Medium
+Hello@123,9,1,4,3,1,Strong
+password,8,0,8,0,0,Weak
+Password1,9,1,7,1,0,Medium
+P@ssword123,10,1,6,3,1,Strong
+abc,3,0,3,0,0,Weak
+Abcdef12,8,1,5,2,0,Medium
+XyZ@9876,8,3,1,4,1,Strong
